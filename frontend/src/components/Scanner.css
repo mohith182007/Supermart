@@ -1,0 +1,271 @@
+.scanner-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.scanner-container h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.scanner-description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.scanner-start {
+  text-align: center;
+}
+
+.btn-start-scan {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 1.5rem 3rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  margin-bottom: 2rem;
+}
+
+.btn-start-scan:hover {
+  transform: scale(1.05);
+}
+
+.manual-entry {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+}
+
+.manual-entry p {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.manual-entry form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.barcode-input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-manual {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-manual:hover {
+  background-color: #2980b9;
+}
+
+.sample-barcodes {
+  text-align: left;
+  margin-top: 1.5rem;
+}
+
+.sample-barcodes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sample-barcodes li {
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  background-color: white;
+  border-radius: 5px;
+  border-left: 3px solid #667eea;
+}
+
+.scanner-active {
+  text-align: center;
+}
+
+#reader {
+  margin: 0 auto 1rem;
+  max-width: 500px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.btn-stop-scan {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-stop-scan:hover {
+  background-color: #c0392b;
+}
+
+.scanner-error {
+  background-color: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.scanned-product {
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scanned-product h3 {
+  text-align: center;
+  color: #27ae60;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.scanned-product-card {
+  background-color: #f8f9fa;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.scanned-product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.scanned-product-info {
+  flex: 1;
+}
+
+.scanned-product-info h4 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.scanned-product-info .category {
+  color: #667eea;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.scanned-product-info .price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 1rem;
+}
+
+.location-info {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.location-info p {
+  margin: 0.25rem 0;
+  color: #555;
+}
+
+.scanned-product-info .stock {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.scanned-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-add,
+.btn-scan-another {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-add {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  flex: 1;
+}
+
+.btn-add:hover {
+  transform: scale(1.05);
+}
+
+.btn-scan-another {
+  background-color: #3498db;
+  color: white;
+  flex: 1;
+}
+
+.btn-scan-another:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .scanned-product-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .scanned-actions {
+    flex-direction: column;
+  }
+
+  .manual-entry form {
+    flex-direction: column;
+  }
+}
